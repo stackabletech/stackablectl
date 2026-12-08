@@ -140,7 +140,7 @@ async fn list_cmd(args: &StackletListArgs) -> Result<String, CmdError> {
                     "CONDITIONS",
                 ])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             let mut error_list = Vec::new();
             let mut error_index = 1;
@@ -225,7 +225,7 @@ async fn credentials_cmd(args: &StackletCredentialsArgs) -> Result<String, CmdEr
 
             table
                 .set_content_arrangement(ContentArrangement::Dynamic)
-                .load_preset(NOTHING)
+                .load_style(NOTHING)
                 .add_row(vec!["USERNAME", &credentials.username])
                 .add_row(vec!["PASSWORD", &credentials.password]);
 

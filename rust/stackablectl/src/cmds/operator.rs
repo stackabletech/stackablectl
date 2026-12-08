@@ -226,7 +226,7 @@ async fn list_cmd(args: &OperatorListArgs, cli: &Cli) -> Result<String, CmdError
             table
                 .set_header(vec!["#", "OPERATOR", "STABLE VERSIONS"])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             for (index, (operator_name, versions)) in versions_list.iter().enumerate() {
                 let versions_string = match versions.0.get(HELM_REPO_NAME_STABLE) {
@@ -297,7 +297,7 @@ async fn describe_cmd(args: &OperatorDescribeArgs, cli: &Cli) -> Result<String, 
             let mut table = Table::new();
             table
                 .set_content_arrangement(arrangement)
-                .load_preset(NOTHING)
+                .load_style(NOTHING)
                 .add_row(vec!["OPERATOR", &args.operator_name.to_string()])
                 .add_row(vec!["STABLE VERSIONS", stable_versions_string.as_str()])
                 .add_row(vec!["TEST VERSIONS", test_versions_string.as_str()])
@@ -474,7 +474,7 @@ fn installed_cmd(args: &OperatorInstalledArgs) -> Result<String, CmdError> {
                     "LAST UPDATED",
                 ])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             for (release_name, release) in installed {
                 table.add_row(vec![

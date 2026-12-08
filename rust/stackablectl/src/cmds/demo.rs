@@ -273,7 +273,7 @@ async fn list_cmd(args: &DemoListArgs, list: demo::List) -> Result<String, CmdEr
             table
                 .set_header(vec!["#", "NAME", "STACK", "DESCRIPTION"])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             for (index, (demo_name, demo_spec)) in list.iter().enumerate() {
                 let row = Row::from(vec![
@@ -325,7 +325,7 @@ async fn describe_cmd(args: &DemoDescribeArgs, list: demo::List) -> Result<Strin
             let mut table = Table::new();
             table
                 .set_content_arrangement(arrangement)
-                .load_preset(NOTHING)
+                .load_style(NOTHING)
                 .add_row(vec!["DEMO", &args.demo_name])
                 .add_row(vec!["DESCRIPTION", &demo.description])
                 .add_row_if(
