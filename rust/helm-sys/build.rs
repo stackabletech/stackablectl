@@ -55,6 +55,10 @@ fn main() {
 
     let bindings = bindgen::builder()
         .header(build_path.join("libgo-helm-wrapper.h").to_str().unwrap())
+        // Only generate bindings for the functions exported by the Go wrapper. The header also
+        // pulls in libc declarations such as malloc and realloc, whose generated signatures
+        // (u64 instead of usize) trigger rustc's runtime symbol lint.
+        .allowlist_function("go_.*|free_go_string")
         .parse_callbacks(Box::new(
             bindgen::CargoCallbacks::new()
                 // libgo-helm-wrapper.h will *always* just have been rebuilt here by the gobuild above
