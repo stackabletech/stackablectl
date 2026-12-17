@@ -1889,7 +1889,7 @@ dependencies = [
 [[package]]
 name = "k8s-version"
 version = "0.1.5"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "darling",
  "regex",
@@ -3461,8 +3461,8 @@ dependencies = [
 
 [[package]]
 name = "stackable-operator"
-version = "0.123.0"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+version = "0.124.0"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "base16ct",
  "base64 0.23.1",
@@ -3475,6 +3475,7 @@ dependencies = [
  "futures",
  "http",
  "indexmap",
+ "indoc",
  "java-properties",
  "jiff 1.1.1",
  "json-patch",
@@ -3506,7 +3507,7 @@ dependencies = [
 [[package]]
 name = "stackable-operator-derive"
 version = "0.3.2"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "darling",
  "proc-macro2",
@@ -3516,8 +3517,8 @@ dependencies = [
 
 [[package]]
 name = "stackable-shared"
-version = "0.2.1"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+version = "0.3.0"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "jiff 1.1.1",
  "k8s-openapi",
@@ -3533,8 +3534,8 @@ dependencies = [
 
 [[package]]
 name = "stackable-telemetry"
-version = "0.6.6"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+version = "0.7.0"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "axum",
  "clap",
@@ -3558,8 +3559,8 @@ dependencies = [
 
 [[package]]
 name = "stackable-versioned"
-version = "0.15.0"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+version = "0.16.0"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "kube",
  "schemars",
@@ -3571,8 +3572,8 @@ dependencies = [
 
 [[package]]
 name = "stackable-versioned-macros"
-version = "0.15.0"
-source = "git+https://github.com/stackabletech//operator-rs.git?branch=chore%2Fring-to-aws-lc-rs#333a872fc57a0f3e665f917860425079b2efdb66"
+version = "0.16.0"
+source = "git+https://github.com/stackabletech/operator-rs.git?tag=stackable-operator-0.124.0#06ac36e69de68006aa5a837a7b260fbb08308960"
 dependencies = [
  "convert_case",
  "darling",
