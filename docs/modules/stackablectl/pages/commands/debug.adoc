@@ -1,4 +1,5 @@
 = stackablectl experimental-debug
+:description: The experimental stackablectl debug command, which starts an ephemeral debug container in a Pod with the target container's volumes and environment.
 
 IMPORTANT: `debug` is an experimental preview command, and may be changed or removed at any time.
 

@@ -1,3 +1,4 @@
 = General Usage
+:description: Overview of all stackablectl commands and global options, as printed by its built-in help, from operator and release to cache and version.
 
 include::management:stackablectl:partial$commands/index.adoc[]

@@ -1,4 +1,5 @@
 = Quickstart
+:description: Quickstart for stackablectl, covering how to list the available demos and install one on an existing or a local kind Kubernetes cluster.
 :page-aliases: stable@stackablectl::quickstart.adoc
 
 In this Quickstart guide, you will install a xref:commands/demo.adoc[demo], which is an end-to-end demonstration of the

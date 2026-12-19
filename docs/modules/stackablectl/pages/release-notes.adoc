@@ -1,6 +1,6 @@
 = Release notes for stackablectl
 :page-toclevels: 3
-:description: Learn about the latest features and changes in the release notes for stackablectl.
+:description: Release notes for stackablectl, covering the new features, changes and fixes in each version of the command-line tool.
 
 A full list of changes is available directly in https://github.com/stackabletech/stackablectl/blob/main/rust/stackablectl/CHANGELOG.md[stackablectl's changelog].
 

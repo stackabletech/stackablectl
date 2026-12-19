@@ -1,4 +1,5 @@
 = Installation
+:description: Installation of stackablectl on Linux, macOS and Windows, covering pre-compiled binaries, building from source and shell completions.
 :page-aliases: stable@stackablectl::installation.adoc
 
 :latest-release: https://github.com/stackabletech/stackablectl/releases/tag/stackablectl-1.5.3

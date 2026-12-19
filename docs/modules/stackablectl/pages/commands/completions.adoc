@@ -1,4 +1,5 @@
 = stackablectl completions
+:description: The stackablectl completions command, which generates shell completion scripts for Bash, Elvish, Fish, Nushell and Zsh on the fly.
 
 The `completions` command allows you to generate shell completions on-the-fly. Usually this is not needed, as we provide
 pre-generated files for that. A guide on how to install these files can be found xref:installation.adoc#shell-comps[here].

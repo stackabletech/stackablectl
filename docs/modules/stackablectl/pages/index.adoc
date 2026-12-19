@@ -1,4 +1,5 @@
 = stackablectl
+:description: Overview of stackablectl, the command-line tool for the Stackable Data Platform, covering how it installs operators, releases, stacks and demos.
 :page-aliases: stable@stackablectl::index.adoc
 
 The `stackablectl` command line tool interacts with the Stackable data platform. It can install individual

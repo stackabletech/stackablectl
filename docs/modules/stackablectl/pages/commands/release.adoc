@@ -1,4 +1,5 @@
 = stackablectl release
+:description: The stackablectl release command, covering how to list, install and upgrade Stackable releases, which bundle operators in tested versions.
 :page-aliases: stable@stackablectl::commands/release.adoc
 
 A release is a bundle of operators of a specific stable version. The stable versions of the operators are tested and

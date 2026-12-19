@@ -1,4 +1,5 @@
 = Add a Stack
+:description: Custom stacks for stackablectl, covering the stacks.yaml format and how to share the pinned product versions of a reference architecture.
 :page-aliases: stable@stackablectl::customization/add_stack.adoc
 
 == Motivation
