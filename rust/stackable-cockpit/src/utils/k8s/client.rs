@@ -63,7 +63,8 @@ pub enum Error {
 
     #[snafu(display("failed to delete object"))]
     KubeRuntimeDelete {
-        source: kube::runtime::wait::delete::Error,
+        #[snafu(source(from(kube::runtime::wait::delete::Error, Box::new)))]
+        source: Box<kube::runtime::wait::delete::Error>,
     },
 
     #[snafu(display("failed to deserialize YAML data"))]

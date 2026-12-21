@@ -30,10 +30,10 @@ pkgs.mkShell rec {
   ];
 
   # derivation runtime dependencies
-  buildInputs = pkgs.lib.concatMap (crate: crate.buildInputs) cargoDependencySet;
+  buildInputs = pkgs.lib.unique (pkgs.lib.concatMap (crate: crate.buildInputs) cargoDependencySet);
 
   # build time dependencies
-  nativeBuildInputs =
+  nativeBuildInputs = pkgs.lib.unique (
     pkgs.lib.concatMap (crate: crate.nativeBuildInputs) cargoDependencySet
     ++ (with pkgs; [
       clang
@@ -44,7 +44,8 @@ pkgs.mkShell rec {
 
       # additions for this repo
       go
-    ]);
+    ])
+  );
 
   LIBCLANG_PATH = "${pkgs.libclang.lib}/lib";
   BINDGEN_EXTRA_CLANG_ARGS = "-I${pkgs.glibc.dev}/include -I${pkgs.clang}/resource-root/include";

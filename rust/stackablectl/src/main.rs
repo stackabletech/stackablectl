@@ -21,13 +21,6 @@ async fn main() -> Result<(), Error> {
     // Parse the CLI args and commands
     let cli = Cli::parse();
 
-    // As stackable-operator pulls in ring and reqwest >= 0.13 pulls in aws_lc_rs, we need
-    // to explicitly tell rustls what provider to use. As other operators use ring, we use
-    // that for consistency reasons here as well.
-    rustls::crypto::ring::default_provider()
-        .install_default()
-        .expect("failed to install ring rustls provider");
-
     // Construct the tracing subscriber
     let format = fmt::format()
         .with_ansi(true)

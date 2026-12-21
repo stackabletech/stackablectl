@@ -225,7 +225,7 @@ async fn list_cmd(
             table
                 .set_header(vec!["#", "RELEASE", "RELEASE DATE", "DESCRIPTION"])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             for (index, (release_name, release_spec)) in release_list.iter().enumerate() {
                 table.add_row(vec![
@@ -279,7 +279,7 @@ async fn describe_cmd(
                 product_table
                     .set_header(vec!["PRODUCT", "OPERATOR VERSION"])
                     .set_content_arrangement(ContentArrangement::Dynamic)
-                    .load_preset(NOTHING);
+                    .load_style(NOTHING);
 
                 for (product_name, product) in &release.products {
                     product_table.add_row(vec![product_name, &product.version.to_string()]);
@@ -289,7 +289,7 @@ async fn describe_cmd(
 
                 table
                     .set_content_arrangement(arrangement)
-                    .load_preset(NOTHING)
+                    .load_style(NOTHING)
                     .add_row(vec!["RELEASE", &args.release])
                     .add_row(vec!["RELEASE DATE", release.date.as_str()])
                     .add_row(vec!["DESCRIPTION", release.description.as_str()])

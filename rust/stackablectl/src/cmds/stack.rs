@@ -264,7 +264,7 @@ fn list_cmd(args: &StackListArgs, stack_list: stack::StackList) -> Result<String
             table
                 .set_header(vec!["#", "STACK", "RELEASE", "DESCRIPTION"])
                 .set_content_arrangement(arrangement)
-                .load_preset(preset);
+                .load_style(preset);
 
             for (index, (stack_name, stack)) in stack_list.iter().enumerate() {
                 table.add_row(vec![
@@ -318,7 +318,7 @@ fn describe_cmd(
                 parameter_table
                     .set_header(vec!["NAME", "DESCRIPTION", "DEFAULT VALUE"])
                     .set_content_arrangement(arrangement.clone())
-                    .load_preset(NOTHING);
+                    .load_style(NOTHING);
 
                 for parameter in &stack.parameters {
                     parameter_table.add_row(vec![
@@ -330,7 +330,7 @@ fn describe_cmd(
 
                 table
                     .set_content_arrangement(arrangement)
-                    .load_preset(NOTHING)
+                    .load_style(NOTHING)
                     .add_row(vec!["STACK", args.stack_name.as_str()])
                     .add_row(vec!["DESCRIPTION", stack.description.as_str()])
                     .add_row(vec!["RELEASE", stack.release.as_str()])

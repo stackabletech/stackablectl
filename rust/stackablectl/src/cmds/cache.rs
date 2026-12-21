@@ -67,7 +67,7 @@ async fn list_cmd(transfer_client: Arc<xfer::Client>) -> Result<String, CmdError
     table
         .set_header(vec!["FILE", "LAST SYNC"])
         .set_constraints(vec![ColumnConstraint::UpperBoundary(Width::Percentage(80))])
-        .load_preset(UTF8_FULL);
+        .load_style(UTF8_FULL);
 
     for (path, modified) in files {
         let file_path = path.to_str().unwrap_or("Invalid UTF-8 Path").to_string();
