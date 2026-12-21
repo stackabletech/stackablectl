@@ -1,4 +1,5 @@
 = stackablectl demo
+:description: The stackablectl demo command, covering how to list, install and uninstall demos on an existing cluster or a local kind or minikube cluster.
 :page-aliases: stable@stackablectl::commands/demo.adoc
 
 A demo is an end-to-end demonstration of the usage of the Stackable data platform. It is tied to a specific stack of the

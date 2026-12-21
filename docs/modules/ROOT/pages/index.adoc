@@ -1,3 +1,4 @@
 = Management Tools for the Stackable Data Platform
+:description: Management tools for the Stackable Data Platform, covering stackablectl, the command-line tool that installs operators, releases, stacks and demos.
 
 * xref:stackablectl:index.adoc[]

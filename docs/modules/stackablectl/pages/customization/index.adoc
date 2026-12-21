@@ -1,4 +1,5 @@
 = Customization
+:description: Customization of stackablectl, covering how to add company-specific releases, stacks and demos next to the ones Stackable provides.
 :page-aliases: stable@stackablectl::customization/index.adoc
 
 If you're working for a large company, chances are that there are multiple teams using the Stackable Data Platform.

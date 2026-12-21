@@ -1,4 +1,5 @@
 = stackablectl cache
+:description: The stackablectl cache command, covering how release, stack and demo definitions are cached for an hour and how to list or clean the cache.
 
 The `cache` command let's you interact with locally cached files. The `stackablectl` tool retrieves release, demo, and
 stack definitions from a dedicated GitHub repository. It additionally retrieves Helm / YAML manifests from various other

@@ -1,4 +1,5 @@
 = stackablectl stack
+:description: The stackablectl stack command, covering how to list, install and uninstall stacks of Stackable products and third-party services.
 :page-aliases: stable@stackablectl::commands/stack.adoc
 
 A stack is a collection of ready-to-use Stackable data products as well as required third-party services like Postgresql

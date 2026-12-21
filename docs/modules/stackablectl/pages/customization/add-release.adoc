@@ -1,4 +1,5 @@
 = Add a Release
+:description: Custom releases for stackablectl, covering the releases.yaml format and how to pin the same operator versions across a whole company.
 :page-aliases: stable@stackablectl::customization/add_release.adoc
 
 == Motivation

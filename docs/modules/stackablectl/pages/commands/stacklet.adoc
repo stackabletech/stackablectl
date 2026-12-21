@@ -1,4 +1,5 @@
 = stackablectl stacklets
+:description: The stackablectl stacklet command, which lists the deployed stacklets with their product, namespace, endpoints and conditions.
 :page-aliases: stable@stackablectl::commands/services.adoc
 
 The `stacklet` command allows you to interact with deployed stacklets, which are bundles of resources and containers

@@ -1,4 +1,5 @@
 = Add a Demo
+:description: Custom demos for stackablectl, covering the demos.yaml format and how to use a custom demo file next to the demos Stackable provides.
 :page-aliases: stable@stackablectl::customization/add_demo.adoc
 
 == Motivation
